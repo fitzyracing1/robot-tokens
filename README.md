@@ -36,9 +36,6 @@ pip install .
 pip install 'robot-tokens[offswitch] @ git+https://github.com/fitzyracing1/robot-tokens'
 ```
 
-Until the first implementation is merged, install from the `feat/initial`
-branch: `pip install git+https://github.com/fitzyracing1/robot-tokens.git@feat/initial`
-
 Python 3.9+, no required dependencies.
 
 ## Usage
